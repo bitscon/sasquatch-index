@@ -3,16 +3,16 @@
 # relationships. Committed so the next run can report what changed.
 # No click or money figures live here: the repository is public.
 
-checked_at: "2026-12-05T17:33:05Z"
+checked_at: "2026-12-06T17:30:08Z"
 feed:
   advertiser: "NORTIV 8 Shoes"
   feed_id: "105652"
   feed_name: "NORTIV8 Product Feed"
-  last_imported: "2026-11-27 06:02:51"
-  last_checked: "2026-12-05 06:02:10"
-  products: "5208"
+  last_imported: "2026-12-06 06:02:11"
+  last_checked: "2026-12-06 06:02:03"
+  products: "5055"
 feeds_visible_to_key:
-  - "NORTIV 8 Shoes / NORTIV8 Product Feed / active / last imported 2026-11-27 06:02:51"
+  - "NORTIV 8 Shoes / NORTIV8 Product Feed / active / last imported 2026-12-06 06:02:11"
   - "TideWe / sftp://datafeeds.shareasale.com/Awin/92895/feed.zip / active / last imported 2026-05-15 17:56:47"
   - "Piscifun / sftp://datafeeds.shareasale.com/Awin/68150/feed.zip / active / last imported 2026-05-15 18:00:43"
   - "Giftlab / sftp://datafeeds.shareasale.com/Awin/115671/feed.zip / active / last imported 2026-05-15 18:57:44"
