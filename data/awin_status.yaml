@@ -3,13 +3,13 @@
 # relationships. Committed so the next run can report what changed.
 # No click or money figures live here: the repository is public.
 
-checked_at: "2026-12-06T17:30:08Z"
+checked_at: "2026-12-07T22:11:11Z"
 feed:
   advertiser: "NORTIV 8 Shoes"
   feed_id: "105652"
   feed_name: "NORTIV8 Product Feed"
   last_imported: "2026-12-06 06:02:11"
-  last_checked: "2026-12-06 06:02:03"
+  last_checked: "2026-12-07 06:02:54"
   products: "5055"
 feeds_visible_to_key:
   - "NORTIV 8 Shoes / NORTIV8 Product Feed / active / last imported 2026-12-06 06:02:11"
