@@ -4,7 +4,7 @@
 # and matched nothing' — both would otherwise leave products.yaml empty
 # and look identical to a visitor.
 
-ran_at: "2026-12-07T22:11:13Z"
+ran_at: "2026-12-08T20:57:50Z"
 source: NORTIV 8 via Awin
 rows_in_feed: 5055
 products_written: 0
@@ -16,7 +16,7 @@ stock_basis: rows the retailer feed flagged in stock and for sale at run time; s
 # were kept.
 feed_status: fresh
 feed_last_imported: "2026-12-06T06:02:11Z"
-feed_age_days: 1
+feed_age_days: 2
 max_feed_age_days: 30
 styles_matched_in_feed: 0
 changes_since_last_run:
